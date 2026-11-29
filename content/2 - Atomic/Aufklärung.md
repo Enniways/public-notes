@@ -1,13 +1,16 @@
 ---
 publish: true
 created: 2026-05-03
-modified: 2026-05-04T21:37:08.382+02:00
-published: 2026-05-04T21:37:08.382+02:00
+modified: 2026-11-29T01:26:12.344Z
+published: 2026-11-29T01:26:12.344Z
 tags:
-  - SoSe26
+  - Semester/SoSe26
   - self-researched
 cssclasses:
   - clean-embeds
 ---
 
+→ [[Die Geschichte]] als eine Sache
+
 ![[Disziplinierung nach Foucault#Strafen In der Aufklärurng nach Foucault]]
+
